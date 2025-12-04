@@ -1,0 +1,12 @@
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+
+    // 데이터베이스 접근할 때 jpa를 쓰겠다.
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // mysql 쓰겠다.
+    runtimeOnly 'com.mysql:mysql-connector-j'
+
+    // 우리가 만들었던 snowflake고, project라는 명령어로 모듈을 불러오겠다.
+    implementation project(':common:snowflake')
+}
